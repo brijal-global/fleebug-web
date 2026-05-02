@@ -19,15 +19,9 @@ export const metadata: Metadata = {
     "Mobile App Development",
     "UI/UX Design",
     "Web Development",
-    "School Management System",
-    "Scholar",
-    "NeoX.js",
-    "Backend Framework",
     "Kathmandu Nepal",
     "Software Company",
     "Digital Solutions",
-    "Pushkar Kumar Sah",
-    "Shivam Kumar Thakur",
   ],
   authors: [
     {
@@ -47,13 +41,13 @@ export const metadata: Metadata = {
     siteName: "Fleebug",
     type: "website",
     images: [
-    {
-      url: "https://fleebug.com/logo.png",
-      width: 1200,
-      height: 630,
-      alt: "Fleebug | Leading Software Development Company",
-    },
-  ],
+      {
+        url: "https://fleebug.com/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Fleebug | Leading Software Development Company",
+      },
+    ],
   },
 };
 

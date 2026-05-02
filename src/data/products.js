@@ -1,8 +1,8 @@
 export const products = [
   {
-    title: "Scholar",
+    title: "Mero School",
     description:
-      "Scholar is a comprehensive edu-management system that helps schools and colleges manage their students, teachers, courses, attendance, results, and more.",
+      "Mero School is a comprehensive edu-management system that helps schools and colleges manage their students, teachers, courses, attendance, results, and more.",
     image: "/product-images/scholar.webp",
     features: [
       "Student & Teacher Management",
@@ -13,8 +13,8 @@ export const products = [
       "Course & Subject Management",
       "Library Management",
     ],
-    link: "https://dev.scholar.fleebug.com",
-    isReleased: true,
+    link: "https://meroschool.fleebug.com",
+    isReleased: false,
   },
   {
     title: "NeoX.js",
